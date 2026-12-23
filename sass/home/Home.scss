@@ -70,7 +70,8 @@ main {
       justify-content: center;
       gap: 100px;
       .home-third-min1 {
-        background-color: #c9c9c9;
+        background-color: #7fa093;
+        color: white;
         max-height: 500px;
         border-radius: 8px;
         .gitt {
@@ -108,8 +109,6 @@ main {
         max-height: 250px;
         margin-bottom: 20px;
       }
-      .home-third-min1 {
-      }
     }
   }
   .home-fourth {
@@ -127,12 +126,6 @@ main {
       padding-top: 30px;
       margin-bottom: 50px;
     }
-  }
-  /* Dark Mode Styles */
-  .dark-mode {
-    background-color: black; /* Solid black background color */
-    color: white; /* White text color for dark mode */
-    transition: background-color 0.5s ease, color 0.5s ease; /* Smooth transition for mode switch */
   }
 
   /* Gradient Animation for Light Mode */
@@ -154,29 +147,27 @@ main {
     top: 20px;
     right: 20px;
     padding: 10px 20px;
-    background-color: rgba(0, 0, 0, 0.5);
-    color: white;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
     border: none;
     border-radius: 5px;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: background-color 0.5s ease;
+    font-family: Arial, Helvetica, sans-serif;
   }
 
   .toggle-dark-mode:hover {
-    background-color: rgba(0, 0, 0, 0.8);
+    background-color: rgba(57, 57, 57, 0.8);
+    color: white;
+    transition: 0.5s ease;
   }
 
   .back-to-top {
     position: fixed;
     bottom: 40px;
     right: 40px;
-    background-color: rgba(
-      70,
-      130,
-      180,
-      0.8
-    ); /* Steel blue color with transparency */
-    color: white;
+    background-color: rgb(0, 0, 0); /* Steel blue color with transparency */
+    color: rgb(255, 255, 255);
     border: none;
     border-radius: 50%;
     width: 50px;
@@ -197,7 +188,8 @@ main {
   }
 
   .back-to-top:hover {
-    background-color: rgba(70, 130, 180, 1); /* Darker blue on hover */
+    background-color: rgb(40, 40, 41); /* Darker blue on hover */
+    transition: 0.7;
   }
 
   /* Animation for SVG icons */
@@ -222,6 +214,32 @@ main {
       color: white;
       font-family: sans-serif;
     }
+  }
+}
+/* Dark Mode Styles */
+body.dark-mode {
+  background-color: rgb(18, 11, 11);
+  color: white !important;
+  transition: background-color 0.5s ease, color 0.5s ease;
+  .toggle-dark-mode {
+    background-color: rgb(255, 255, 255);
+    color: black;
+  }
+  .toggle-dark-mode:hover {
+    background-color: grey;
+    transition: 0.5s ease;
+  }
+  .back-to-top {
+    background-color: white;
+    color: black;
+  }
+  .back-to-top:hover {
+    background-color: beige;
+    transition: 0.7;
+  }
+  .home-third-min1 {
+    background-color: rgb(255, 255, 255) !important;
+    color: black !important;
   }
 }
 @media only screen and (max-width: 1293px) {

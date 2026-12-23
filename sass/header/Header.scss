@@ -6,6 +6,7 @@ body {
     rgba(60, 179, 113, 0.7),
     rgba(238, 130, 238, 0.7)
   );
+
   background-size: 200% 200%; /* Allow gradient to animate over a larger area */
   animation: gradientAnimation 10s ease infinite; /* Animation effect */
   padding: 20px; /* Add padding for content spacing */

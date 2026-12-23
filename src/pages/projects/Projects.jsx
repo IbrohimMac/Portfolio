@@ -15,7 +15,6 @@ const Projects = () => {
           <div className="home-third-min1">
             <img src={i2} alt="" />
             <h4>Crypto Clone</h4>
-
             <div className="gitt">
               <Link className="link" to="https://github.com/IbrohimMac/Crypto">
                 <div className="git">

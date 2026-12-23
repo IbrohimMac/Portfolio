@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from "react";
+// import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import "../../../sass/home/Home.css";
 // import "../../../sass/header/header.css";
 import i1 from "../../../public/Logo2.jpeg";
@@ -45,6 +46,10 @@ const Home = () => {
   const toggleDarkMode = () => {
     setDarkMode((prevMode) => !prevMode);
   };
+
+  useEffect(() => {
+    document.body.classList.toggle("dark-mode", darkMode);
+  }, [darkMode]);
 
   return (
     <main className="container">
